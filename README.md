@@ -23,6 +23,7 @@ This project investigates the adaptive self-assembly of heteroleptic triangular 
 - [Pandas](https://pandas.pydata.org/) for data handling
 - [Matplotlib](https://matplotlib.org/) and [seaborn](https://seaborn.pydata.org/) for visualisation
 - [ASE (Atomic Simulation Environment)](https://wiki.fysik.dtu.dk/ase/) for trajectory analysis
+- [PRISMol](https://github.com/PaulaTeeuwen/PRISMol) v1.0.0 for point groups and Zn Δ/Λ configurations (DOI: [10.5281/zenodo.23516276](https://doi.org/10.5281/zenodo.23516276))
 
 For installing these tools, refer to their respective documentation or package managers suitable for your system.
 

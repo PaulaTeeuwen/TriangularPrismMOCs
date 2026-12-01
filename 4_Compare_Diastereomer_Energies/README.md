@@ -4,11 +4,13 @@ The all-portrait diastereomer was difficult to optimise at the GFN2-xTB level an
 
 Relative energies (kJ/mol), relative to the converged structure of the observed diastereomer:
 
-| Diastereomer | GFN2-xTB (MeCN) | r2SCAN-3c (gas) |
-|---|---|---|
-| Observed (β) | 0.0 | 0.0 |
-| All-landscape (δ) | 91.7 | 157.1 |
-| All-portrait (α) | 88.2 | 41.5 |
+| Diastereomer | Point group | GFN2-xTB (MeCN) | r2SCAN-3c (gas) |
+|---|---|---|---|
+| Observed (β) | *C*<sub>2</sub> | 0.0 | 0.0 |
+| All-landscape (δ) | *D*<sub>3</sub> | 91.7 | 157.1 |
+| All-portrait (α) | *D*<sub>3</sub> | 88.2 | 41.5 |
+
+The point groups were determined with PRISMol v1.0.0 (P. C. P. Teeuwen, Zenodo, 2026, DOI: [10.5281/zenodo.23516276](https://doi.org/10.5281/zenodo.23516276)) from the Δ/Λ configuration of the six Zn<sup>II</sup> centres (PRISMol outcome 2). The r2SCAN-3c structures need `--bond-scale 1.25`, as their Zn–N bonds reach 2.34 Å.
 
 ## Final structures
 `final_structures/` contains the converged geometries these energies come from (total energy in E<sub>h</sub> on the comment line of each file) and the start structures.

@@ -33,6 +33,17 @@ No standard-state correction is needed, as two molecules give two.
 
 Every optimised structure keeps the connectivity, the six-coordinate Zn and the Δ/Λ handedness of all Zn centres of its start structure. Tet1–3, TP1 and TP3 are homochiral. The Cube (6 Δ + 2 Λ) and TP2 (4 Δ + 2 Λ) have mixed handedness, as in their crystal structures.
 
+Point groups from PRISMol v1.0.0 (P. C. P. Teeuwen, Zenodo, 2026, DOI: [10.5281/zenodo.23516276](https://doi.org/10.5281/zenodo.23516276)), from the Zn configuration (outcome 2) and from the actual geometry (outcome 4):
+
+| Species | Zn configuration | Outcome 2 | Outcome 4 |
+|---|---|---|---|
+| Tet1, Tet2, Tet3 | 4 Δ or 4 Λ | *T* | Tet1 *C*<sub>1</sub>, Tet2 *T*, Tet3 *D*<sub>2</sub> |
+| Cube | 6 Δ + 2 Λ | *D*<sub>3</sub> | *C*<sub>1</sub> |
+| TP1, TP3 | 6 Δ | *D*<sub>3</sub> | *C*<sub>1</sub> |
+| TP2 | 4 Δ + 2 Λ | *C*<sub>2</sub> | *C*<sub>1</sub> |
+
+ORCA assigns *C*<sub>1</sub> to every species, so all rotational symmetry numbers are 1. With σ = 12 for Tet2 (*T*) and σ = 4 for Tet3 (*D*<sub>2</sub>), Δ*G* would be 6.2 and 3.4 kJ mol<sup>−1</sup> more negative for *n* = 2 and 3.
+
 Gas-phase values were also computed but are not reported. Because the reaction redistributes charge, they are dominated by electrostatic repulsion that the solvent screens.
 
 ## Results (acetonitrile, 298.15 K, kJ mol<sup>−1</sup>)
