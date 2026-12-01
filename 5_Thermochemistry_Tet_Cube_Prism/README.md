@@ -53,7 +53,7 @@ All three prisms are favoured at the r<sup>2</sup>SCAN-3c level, and the reactio
 | Path | Contents |
 |---|---|
 | `structures/start/` | start geometries of step 1 (xyz) |
-| `structures/GFN2_ALPB_MeCN/` | optimised GFN2-xTB ALPB(MeCN) geometries, used for the single points |
+| `structures/GFN2_ALPB_MeCN/` | **final structures**: optimised GFN2-xTB ALPB(MeCN) geometries (no imaginary modes), used for the frequencies and the r<sup>2</sup>SCAN-3c single points. The comment line gives the compound and energy |
 | `inputs/` | ORCA inputs for both steps (charge line shown for a prism) |
 | `results/species_MeCN_Eh.csv` | per-species *E*(GFN2-xTB), *H*(*T*), *TS*, δ*G*<sub>RRHO</sub> and *E*(r<sup>2</sup>SCAN-3c), in E<sub>h</sub> |
 | `results/reaction_MeCN_kJmol.csv` | the table above |

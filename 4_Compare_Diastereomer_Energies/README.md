@@ -1,6 +1,6 @@
 We compared the energies of three diastereomers of cage **2**: the diastereomer observed in the crystal structure (β) and two predicted homochiral diastereomers, all-landscape (δ) and all-portrait (α).
 Each structure was optimised with GFN2-xTB with ALPB(acetonitrile) and then with r2SCAN-3c in the gas phase (ORCA 6.1.0, charge +12, singlet).
-The all-portrait diastereomer was difficult to optimise at the GFN2-xTB level and needed constrained optimisations first.
+The all-portrait diastereomer was difficult to optimise at the GFN2-xTB level and needed constrained optimisations first. Its r2SCAN-3c structure was then re-optimised with GFN2-xTB ALPB(acetonitrile), which gave a minimum 28 kJ/mol lower than the first GFN2-xTB optimisation. This lower minimum is the one reported below.
 
 Relative energies (kJ/mol), relative to the converged structure of the observed diastereomer:
 
@@ -22,7 +22,7 @@ Relative energies (kJ/mol), relative to the converged structure of the observed 
 All final structures have the same connectivity as their start structure, six-coordinate Zn and unchanged Δ/Λ handedness at every Zn (observed: 4 + 2, mixed; all-landscape and all-portrait: homochiral).
 This can be checked with `../5_Thermochemistry_Tet_Cube_Prism/tools/check_structure.py` and `stereo_check.py`.
 
-A second all-portrait GFN2-xTB minimum, from a different start geometry, lies 116.5 kJ/mol above the observed diastereomer. It is not used.
+The first all-portrait GFN2-xTB minimum (the start of the r2SCAN-3c optimisation) lies 116.5 kJ/mol above the observed diastereomer and is not used in the table.
 
 ## Other folders
 The `Xtal_*`, `alllandscape_*` and `allportrait_*` folders contain the ORCA inputs, job scripts, trajectories and intermediate geometries of the individual runs (`*_GFN2_ORCA` = GFN2-xTB step, `*_r2SCAN3c_ORCA` = r2SCAN-3c step).

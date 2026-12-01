@@ -1,0 +1,19 @@
+{
+  "title": "Code and data for \"Heteroleptic Triangular Prisms from a Quadrilateral Subcomponent with Continuously Variable Geometry\"",
+  "upload_type": "software",
+  "description": "<p>Scripts, ORCA input files and calculated structures for the computational analyses in H. Xu, P. C. P. Teeuwen, T. K. Ronson and J. R. Nitschke, <i>Heteroleptic Triangular Prisms from a Quadrilateral Subcomponent with Continuously Variable Geometry</i>.</p><ol><li>Conformer enumeration of the flexible naphthylene-based tetramine A (C<sub>2</sub>-symmetric and unconstrained dihedral scans) and N&middot;&middot;&middot;N distance analysis.</li><li>PBE-D3/def2-TZVP single-point energies of the C<sub>2</sub>-symmetric conformers.</li><li>Geometry of A in the crystal structures of prisms 1&ndash;3.</li><li>GFN2-xTB and r<sup>2</sup>SCAN-3c energies of three diastereomers of prism 2.</li><li>Thermochemistry of Tet + pseudo cube &rarr; 2 prisms in acetonitrile (GFN2-xTB and r<sup>2</sup>SCAN-3c//GFN2-xTB).</li></ol>",
+  "creators": [
+    {"name": "Teeuwen, Paula C. P.", "affiliation": "Yusuf Hamied Department of Chemistry, University of Cambridge", "orcid": "0000-0002-2571-8161"},
+    {"name": "Xu, Houyang", "affiliation": "Yusuf Hamied Department of Chemistry, University of Cambridge", "orcid": "0000-0001-9251-6968"}
+  ],
+  "contributors": [
+    {"name": "Nitschke, Jonathan R.", "affiliation": "Yusuf Hamied Department of Chemistry, University of Cambridge", "orcid": "0000-0002-4060-5122", "type": "Supervisor"}
+  ],
+  "license": "MIT",
+  "keywords": ["metal-organic cages", "subcomponent self-assembly", "heteroleptic cages", "conformational analysis", "GFN2-xTB", "r2SCAN-3c", "thermochemistry", "ORCA"],
+  "related_identifiers": [
+    {"identifier": "10.26434/chemrxiv.15006504/v2", "relation": "isSupplementTo", "resource_type": "publication-preprint", "scheme": "doi"},
+    {"identifier": "https://github.com/PaulaTeeuwen/TriangularPrismMOCs", "relation": "isSupplementTo", "scheme": "url"}
+  ],
+  "version": "1.0.0"
+}

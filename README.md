@@ -1,8 +1,12 @@
 
 # Naphthylene-Triangular-Prisms
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24731194.svg)](https://doi.org/10.5281/zenodo.24731194)
+
 This repository contains the scripts and xyz-files relevant for the study of a series of triangular prismatic metal-organic cages (MOCs) from the subcomponent self-assembly of a geometrically flexible quadrilateral tetramine and increasingly large triamine building blocks.
 
-**Reference:** H. Xu, C. P. P. Teeuwen, T. K. Ronson and J. R. Nitschke, *Heteroleptic Triangular Prisms from a Quadrilateral Subcomponent with Continuously Variable Geometry*, ChemRxiv, 2026 (under revision at *J. Am. Chem. Soc.*). DOI: [10.26434/chemrxiv.15006504/v2](https://doi.org/10.26434/chemrxiv.15006504/v2)
+**Reference:** H. Xu, P. C. P. Teeuwen, T. K. Ronson and J. R. Nitschke, *Heteroleptic Triangular Prisms from a Quadrilateral Subcomponent with Continuously Variable Geometry*, ChemRxiv, 2026 (under revision at *J. Am. Chem. Soc.*). DOI: [10.26434/chemrxiv.15006504/v2](https://doi.org/10.26434/chemrxiv.15006504/v2)
+
+**Archived version of this repository:** Zenodo, DOI: [10.5281/zenodo.24731194](https://doi.org/10.5281/zenodo.24731194)
 
 Watch this video to see how the flexible quadrilateral geometry of the tetramine subcomponent works:
 
