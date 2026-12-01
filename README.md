@@ -110,13 +110,13 @@ Analysis of tetramine **A** geometries observed in crystal structures of cages *
 - Close to default conformation
 
 ## Diastereomers of Cage 2
-To understand why cage **2** crystallises as the observed diastereomer (one portrait and two landscape tetramines, heterochiral metal vertices), its energy was compared with two predicted homochiral diastereomers built from *C*<sub>2</sub>-symmetric tetramines (all-landscape and all-portrait). The structures were optimised with GFN2-xTB with ALPB(MeCN) and then with r<sup>2</sup>SCAN-3c in the gas phase (ORCA 6.1.0). Relative energies in kJ mol<sup>−1</sup> (Table S3 of the SI):
+To understand why cage **2** crystallises as the observed diastereomer (one portrait and two landscape tetramines, heterochiral metal vertices), its energy was compared with two predicted homochiral diastereomers built from *C*<sub>2</sub>-symmetric tetramines (all-landscape and all-portrait). The structures were optimised with GFN2-xTB with ALPB(MeCN) and then with r<sup>2</sup>SCAN-3c in the gas phase (ORCA 6.1.0). Relative energies in kJ mol<sup>−1</sup>:
 
 | Diastereomer | GFN2-xTB (MeCN) | r<sup>2</sup>SCAN-3c (gas) |
 |---|---|---|
 | Observed (β) | 0.0 | 0.0 |
-| All-landscape (δ) | 91.3 | 157.1 |
-| All-portrait (α) | 87.8 | 41.5 |
+| All-landscape (δ) | 91.7 | 157.1 |
+| All-portrait (α) | 88.2 | 41.5 |
 
 The observed diastereomer is the lowest in energy at both levels. Inputs and structures are in `4_Compare_Diastereomer_Energies/`.
 
