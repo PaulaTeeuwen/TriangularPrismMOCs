@@ -1,0 +1,9 @@
+# Step 1 for TP3: as 1_GFN2_optfreq.inp with MaxStep 0.1 (starts from crystal H positions).
+! XTB2 TightOpt Freq ALPB(acetonitrile)
+%maxcore 6000
+%pal nprocs 8 end
+%geom
+  MaxIter 1000
+  MaxStep 0.1   # small steps: starts from crystal H positions
+end
+*xyzfile 12 1 start.xyz

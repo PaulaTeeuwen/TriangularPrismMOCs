@@ -21,14 +21,11 @@ This project investigates the adaptive self-assembly of heteroleptic triangular 
 For installing these tools, refer to their respective documentation or package managers suitable for your system.
 
 ## Repository Structure
-- `scripts/`: Contains all Python scripts for conformational analysis and data visualisation
-- `conformers/`: Contains CSV files with conformer geometry data
-  - `distances_5.csv`: Complete conformer enumeration (72⁴ = 26,873,856 conformers)
-  - `distances_unique_*.csv`: Filtered conformer datasets
-  - `conformer_distances_data.csv`: Conformer data with DFT energies
-- `DFT_calculations/`: Contains input and output files for DFT calculations
-  - *C*<sub>2</sub>-symmetric conformers (1,296 conformers with single-point DFT energies)
-  - Non-*C*<sub>2</sub> conformers (filtered by 100 kcal mol⁻¹ threshold)
+- `1_Create_Conformers_2DA/`: *C*<sub>2</sub>-symmetric conformer enumeration of tetramine **A** (two dihedral angles) and N–N distance plots
+- `2_Calculate_DFT_SPE/`: PBE-D3/def2-TZVP single-point energies of these conformers (ORCA inputs and outputs, combined results and plots)
+- `3_Create_Conformers_4DA/`: enumeration without symmetry constraints (four dihedral angles) and violin/scatter plots. `distances_5.csv` (1.9 GB) is too large for GitHub; the script that creates it is included.
+- `4_Compare_Diastereomer_Energies/`: GFN2-xTB and r<sup>2</sup>SCAN-3c energies of the observed and predicted diastereomers of cage **2**
+- `5_Thermochemistry_Tet_Cube_Prism/`: thermochemistry of the formation of prisms **1**–**3** from the homoleptic tetrahedra and pseudo cube (GFN2-xTB and r<sup>2</sup>SCAN-3c in acetonitrile); see its README
 
 ## Cages
 The three triangular prismatic cages (**1**-**3**) were synthesised via subcomponent self-assembly:
@@ -109,11 +106,6 @@ Analysis of tetramine **A** geometries observed in crystal structures of cages *
 - All three tetramine units in landscape orientation
 - Mean geometry: (15.92 ± 0.22) × (9.70 ± 0.50) Å
 - Close to default conformation
-=======
-# TriangularPrismaticMOCs
-This repository contains the initial scripts used to calculate the geometric ranges of flexible quadrilateral subcomponents.
 
-Watch this video to see how the flexible quadrilateral geometry of the tetramine subcomponent works:
-[![Watch the video](https://img.youtube.com/vi/Om998bbISRY/0.jpg)](https://www.youtube.com/watch?v=Om998bbISRY)
-
-
+## Thermochemistry of Prism Formation
+The reactions Tet*n* + pseudo cube → 2 prisms (*n* = 1–3) are exergonic in acetonitrile at the r<sup>2</sup>SCAN-3c//GFN2-xTB level (Δ*G* = −69.9, −17.6 and −68.4 kJ mol<sup>−1</sup> for prisms **1**, **2** and **3**). Details, structures and data are in `5_Thermochemistry_Tet_Cube_Prism/`.

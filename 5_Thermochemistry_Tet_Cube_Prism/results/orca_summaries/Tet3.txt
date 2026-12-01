@@ -1,0 +1,43 @@
+Tet3 (tetrahedron of D), MeCN. Excerpts of the ORCA 6.1.0 outputs (full outputs available on request).
+
+== Step 1: GFN2-xTB ALPB(acetonitrile) opt + numerical frequencies
+imaginary modes: 0
+
+THERMOCHEMISTRY AT 298.15K
+
+Temperature         ...   298.15 K
+Pressure            ...     1.00 atm
+Total Mass          ...  3337.22 AMU
+Quasi RRHO          ...     True
+
+Electronic energy                ...   -606.35605704 Eh
+Zero point energy                ...      2.93264533 Eh    1840.26 kcal/mol
+Thermal vibrational correction   ...      0.19857865 Eh     124.61 kcal/mol
+Thermal rotational correction    ...      0.00141627 Eh       0.89 kcal/mol
+Thermal translational correction ...      0.00141627 Eh       0.89 kcal/mol
+Total thermal energy                   -603.22200051 Eh
+
+Total thermal energy              ...   -603.22200051 Eh
+Thermal Enthalpy correction       ...      0.00094421 Eh       0.59 kcal/mol
+Total Enthalpy                    ...   -603.22105630 Eh
+
+Note: Rotational entropy computed according to Herzberg
+Point Group:  C1, Symmetry Number:   1
+
+Vibrational entropy computed according to the QRRHO of S. Grimme
+
+Electronic entropy                ...      0.00000000 Eh      0.00 kcal/mol
+Vibrational entropy               ...      0.35682262 Eh    223.91 kcal/mol
+Rotational entropy                ...      0.02292741 Eh     14.39 kcal/mol
+Translational entropy             ...      0.02383913 Eh     14.96 kcal/mol
+Final entropy term                ...      0.40358915 Eh    253.26 kcal/mol
+
+Total enthalpy                    ...   -603.22105630 Eh
+Final Gibbs free energy         ...   -603.62464546 Eh
+
+G-E(el)                           ...      2.73141158 Eh   1713.98 kcal/mol
+
+== Step 2: r2SCAN-3c SMD(MeCN) single point on the step-1 geometry
+FINAL SINGLE POINT ENERGY -16746.959658862579
+SMD-CDS solvent descriptors:
+

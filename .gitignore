@@ -1,9 +1,13 @@
-./4_Compare_Diastereomer_Energies/alllandscape_GFN2_ORCA/ORCA.out
-./3_Create_Conformers_4DA/distances_5.csv
-./4_Compare_Diastereomer_Energies/alllandscape_r2SCAN3c_ORCA/ORCA-1.gbw
-./4_Compare_Diastereomer_Energies/alllandscape_r2SCAN3c_ORCA/ORCA.gbw
-./4_Compare_Diastereomer_Energies/Xtal_r2SCAN3c_ORCA/ORCA-1.gbw
-./4_Compare_Diastereomer_Energies/Xtal_r2SCAN3c_ORCA/ORCA.gbw
+# macOS
+.DS_Store
+
+# Large calculation files (ORCA outputs, wavefunctions, Hessians)
 *.out
 *.gbw
+*.hess
+*.tmp
+
+# CSV files are not tracked (distances_5.csv in 3_Create_Conformers_4DA is 1.9 GB),
+# except the small result tables of the thermochemistry
 *.csv
+!5_Thermochemistry_Tet_Cube_Prism/results/*.csv

@@ -1,0 +1,42 @@
+TP3 (prism 3), MeCN. Excerpts of the ORCA 6.1.0 outputs (full outputs available on request).
+
+== Step 1: GFN2-xTB ALPB(acetonitrile) opt + numerical frequencies
+imaginary modes: 0
+
+THERMOCHEMISTRY AT 298.15K
+
+Temperature         ...   298.15 K
+Pressure            ...     1.00 atm
+Total Mass          ...  4927.71 AMU
+Quasi RRHO          ...     True
+
+Electronic energy                ...   -893.65397156 Eh
+Zero point energy                ...      4.30014159 Eh    2698.37 kcal/mol
+Thermal vibrational correction   ...      0.29412676 Eh     184.57 kcal/mol
+Thermal rotational correction    ...      0.00141627 Eh       0.89 kcal/mol
+Thermal translational correction ...      0.00141627 Eh       0.89 kcal/mol
+Total thermal energy                   -889.05687067 Eh
+
+Total thermal energy              ...   -889.05687067 Eh
+Thermal Enthalpy correction       ...      0.00094421 Eh       0.59 kcal/mol
+Total Enthalpy                    ...   -889.05592646 Eh
+
+Note: Rotational entropy computed according to Herzberg
+Point Group:  C1, Symmetry Number:   1
+
+Vibrational entropy computed according to the QRRHO of S. Grimme
+
+Electronic entropy                ...      0.00000000 Eh      0.00 kcal/mol
+Vibrational entropy               ...      0.52933002 Eh    332.16 kcal/mol
+Rotational entropy                ...      0.02366772 Eh     14.85 kcal/mol
+Translational entropy             ...      0.02439110 Eh     15.31 kcal/mol
+Final entropy term                ...      0.57738884 Eh    362.32 kcal/mol
+
+Total enthalpy                    ...   -889.05592646 Eh
+Final Gibbs free energy         ...   -889.63331530 Eh
+
+G-E(el)                           ...      4.02065626 Eh   2522.99 kcal/mol
+
+== Step 2: r2SCAN-3c SMD(MeCN) single point on the step-1 geometry
+FINAL SINGLE POINT ENERGY -24888.231799770652
+

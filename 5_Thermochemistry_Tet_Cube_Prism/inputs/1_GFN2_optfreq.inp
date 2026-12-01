@@ -1,0 +1,9 @@
+# Step 1: GFN2-xTB ALPB(acetonitrile) optimisation + numerical frequencies (298.15 K).
+# Charge/multiplicity line: Tet 8 1, Cube 16 1, TP 12 1 (example: TP).
+! XTB2 TightOpt Freq ALPB(acetonitrile)
+%maxcore 6000
+%pal nprocs 8 end
+%geom
+  MaxIter 1000
+end
+*xyzfile 12 1 start.xyz

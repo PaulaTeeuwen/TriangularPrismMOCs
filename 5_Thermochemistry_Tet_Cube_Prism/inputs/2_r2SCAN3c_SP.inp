@@ -1,0 +1,13 @@
+# Step 2: r2SCAN-3c SMD(MeCN) single point on the optimised step-1 geometry (start.xyz).
+# Charge/multiplicity line: Tet 8 1, Cube 16 1, TP 12 1 (example: TP).
+! r2SCAN-3c TightSCF DefGrid3
+%cpcm
+  smd true
+  SMDsolvent "MeCN"
+end
+%maxcore 6000
+%pal nprocs 32 end
+%scf
+  MaxIter 500
+end
+*xyzfile 12 1 start.xyz
