@@ -1,0 +1,11 @@
+#! XTB2 OPT TightSCF
+! r2SCAN-3c OPT TightSCF defgrid2 SlowConv
+#r2SCAN-3c OPT NormalSCF defgrid2 def2/J SlowConv
+#%moinp "ORCA-2.gbw"
+%maxcore 4500
+%PAL NPROCS 10 END
+#%CPCM SMD TRUE
+#      SMDSOLVENT "MeCN"
+#END
+*xyzfile 12 1 Houyang_TP_1_GFN2.xyz
+

@@ -1,0 +1,9 @@
+! r2SCAN-3c OPT TightSCF defgrid2 SlowConv
+#r2SCAN-3c OPT NormalSCF defgrid2 def2/J SlowConv
+#%moinp "ORCA-2.gbw"
+%maxcore 6500
+%PAL NPROCS 8 END
+#%CPCM SMD TRUE
+#      SMDSOLVENT "MeCN"
+#END
+*xyzfile 12 1  ORCA_5.xyz

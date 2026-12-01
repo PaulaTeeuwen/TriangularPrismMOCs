@@ -1,0 +1,9 @@
+! r2SCAN-3c OPT TightSCF defgrid3 SlowConv
+#r2SCAN-3c OPT NormalSCF defgrid2 def2/J SlowConv
+#%moinp "ORCA-2.gbw"
+%maxcore 6500
+%PAL NPROCS 8 END
+%CPCM SMD TRUE
+      SMDSOLVENT "MeCN"
+END
+*xyzfile 8 1 Houyang_Tet_1_XRD_Zn_DFT_g.xyz
