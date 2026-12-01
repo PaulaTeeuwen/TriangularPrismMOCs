@@ -13,8 +13,8 @@ where Tet*n* is the homoleptic [Zn<sub>4</sub>L<sub>4</sub>]<sup>8+</sup> tetrah
 | Tet3 | tetrahedron of triamine D | +8 | MOCCA model (no crystal structure) |
 | Cube | pseudo cube **6** | +16 | crystal structure |
 | TP1 | prism **1** (A + B) | +12 | crystal structure |
-| TP2 | prism **2** (A + C) | +12 | crystal structure |
-| TP3 | prism **3** (A + D) | +12 | crystal structure (cage 1 of 3, C–H set to 1.08 Å) |
+| TP2 | prism **2** (A + C) | +12 | optimised observed diastereomer from `4_Compare_Diastereomer_Energies` |
+| TP3 | prism **3** (A + D) | +12 | crystal structure |
 
 Counterions and solvent were removed from all crystal structures.
 
@@ -52,7 +52,7 @@ All three prisms are favoured at the r<sup>2</sup>SCAN-3c level, and the reactio
 
 | Path | Contents |
 |---|---|
-| `structures/start/` | start geometries (xyz) |
+| `structures/start/` | start geometries of step 1 (xyz) |
 | `structures/GFN2_ALPB_MeCN/` | optimised GFN2-xTB ALPB(MeCN) geometries, used for the single points |
 | `inputs/` | ORCA inputs for both steps (charge line shown for a prism) |
 | `results/species_MeCN_Eh.csv` | per-species *E*(GFN2-xTB), *H*(*T*), *TS*, δ*G*<sub>RRHO</sub> and *E*(r<sup>2</sup>SCAN-3c), in E<sub>h</sub> |
