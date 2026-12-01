@@ -2,6 +2,8 @@
 # Naphthylene-Triangular-Prisms
 This repository contains the scripts and xyz-files relevant for the study of a series of triangular prismatic metal-organic cages (MOCs) from the subcomponent self-assembly of a geometrically flexible quadrilateral tetramine and increasingly large triamine building blocks.
 
+**Reference:** H. Xu, C. P. P. Teeuwen, T. K. Ronson and J. R. Nitschke, *Heteroleptic Triangular Prisms from a Quadrilateral Subcomponent with Continuously Variable Geometry*, ChemRxiv, 2026 (under revision at *J. Am. Chem. Soc.*). DOI: [10.26434/chemrxiv.15006504/v2](https://doi.org/10.26434/chemrxiv.15006504/v2)
+
 Watch this video to see how the flexible quadrilateral geometry of the tetramine subcomponent works:
 
 [![Watch the video](https://img.youtube.com/vi/Om998bbISRY/0.jpg)](https://www.youtube.com/watch?v=Om998bbISRY)
@@ -12,10 +14,10 @@ This project investigates the adaptive self-assembly of heteroleptic triangular 
 ## Software Used
 - [Python](https://www.python.org/) 3.12.8
 - [RDKit](https://www.rdkit.org/) for molecular structure generation and manipulation
-- [ORCA](https://www.faccts.de/orca/) v6.1.0 for DFT calculations
-- [NumPy](https://numpy.org/) for numerical computations
+- [ORCA](https://www.faccts.de/orca/) v6.1.0 for DFT (PBE-D3, r<sup>2</sup>SCAN-3c) and GFN2-xTB calculations (through its XTB interface, with ALPB and SMD implicit solvation)
+- [NumPy](https://numpy.org/) and [SciPy](https://scipy.org/) for numerical computations
 - [Pandas](https://pandas.pydata.org/) for data handling
-- [Matplotlib](https://matplotlib.org/) for visualisation
+- [Matplotlib](https://matplotlib.org/) and [seaborn](https://seaborn.pydata.org/) for visualisation
 - [ASE (Atomic Simulation Environment)](https://wiki.fysik.dtu.dk/ase/) for trajectory analysis
 
 For installing these tools, refer to their respective documentation or package managers suitable for your system.
@@ -48,7 +50,7 @@ Based on previous knowledge that heteroleptic triangular prisms feature *C*<sub>
 Input: SMILES string of tetramine A
 Method: ETKDG (RDKit) for 3D structure generation
 DFT level: PBE-D3/def2-TZVP with TightSCF convergence
-Energy threshold: 100 kcal mol<sup>-1</sup> above minimum
+Energy threshold: 100 kcal/mol above minimum
 Conformers analysed: 811 (after filtering)
 ```
 
@@ -106,6 +108,17 @@ Analysis of tetramine **A** geometries observed in crystal structures of cages *
 - All three tetramine units in landscape orientation
 - Mean geometry: (15.92 ± 0.22) × (9.70 ± 0.50) Å
 - Close to default conformation
+
+## Diastereomers of Cage 2
+To understand why cage **2** crystallises as the observed diastereomer (one portrait and two landscape tetramines, heterochiral metal vertices), its energy was compared with two predicted homochiral diastereomers built from *C*<sub>2</sub>-symmetric tetramines (all-landscape and all-portrait). The structures were optimised with GFN2-xTB with ALPB(MeCN) and then with r<sup>2</sup>SCAN-3c in the gas phase (ORCA 6.1.0). Relative energies in kJ mol<sup>−1</sup> (Table S3 of the SI):
+
+| Diastereomer | GFN2-xTB (MeCN) | r<sup>2</sup>SCAN-3c (gas) |
+|---|---|---|
+| Observed (β) | 0.0 | 0.0 |
+| All-landscape (δ) | 91.3 | 157.1 |
+| All-portrait (α) | 87.8 | 41.5 |
+
+The observed diastereomer is the lowest in energy at both levels. Inputs and structures are in `4_Compare_Diastereomer_Energies/`.
 
 ## Thermochemistry of Prism Formation
 The reactions Tet*n* + pseudo cube → 2 prisms (*n* = 1–3) are exergonic in acetonitrile at the r<sup>2</sup>SCAN-3c//GFN2-xTB level (Δ*G* = −69.9, −17.6 and −68.4 kJ mol<sup>−1</sup> for prisms **1**, **2** and **3**). Details, structures and data are in `5_Thermochemistry_Tet_Cube_Prism/`.
