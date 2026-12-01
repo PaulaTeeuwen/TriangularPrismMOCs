@@ -10,7 +10,7 @@ Relative energies (kJ/mol), relative to the converged structure of the observed 
 | All-landscape (δ) | *D*<sub>3</sub> | 91.7 | 157.1 |
 | All-portrait (α) | *D*<sub>3</sub> | 88.2 | 41.5 |
 
-The point groups were determined with PRISMol v1.0.0 (P. C. P. Teeuwen, Zenodo, 2026, DOI: [10.5281/zenodo.23516276](https://doi.org/10.5281/zenodo.23516276)) from the Δ/Λ configuration of the six Zn<sup>II</sup> centres (PRISMol outcome 2). The r2SCAN-3c structures need `--bond-scale 1.25`, as their Zn–N bonds reach 2.34 Å.
+The point groups were determined with PRISMol v1.0.0 (P. C. P. Teeuwen, Zenodo, 2026, DOI: [10.5281/zenodo.23516276](https://doi.org/10.5281/zenodo.23516276)) (outcome 2, realized topology) for the start structures (crystal structure and MM3 models) and the GFN2-xTB and r2SCAN-3c structures, which all give the same point group. The crystal structure and the r2SCAN-3c structures need `--bond-scale 1.25`, as their Zn–N bonds reach 2.32–2.34 Å.
 
 ## Final structures
 `final_structures/` contains the converged geometries these energies come from (total energy in E<sub>h</sub> on the comment line of each file) and the start structures.
