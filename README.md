@@ -101,10 +101,11 @@ Analysis of tetramine **A** geometries observed in crystal structures of cages *
 - All three tetramine units in portrait orientation
 - Mean geometry: (10.62 ± 0.27) × (15.33 ± 0.13) Å
 - More equilateral than default conformation
+- Homochiral metal vertices (all Δ or all Λ), point group *D*<sub>3</sub>
 
 **Cage 2:**
-- Mixed orientations: one portrait, two landscape
-- Heterochiral metal vertices (2:1 or 1:2 ratio of Λ:Δ)
+- Mixed orientations: two portrait, one landscape
+- Heterochiral metal vertices (2:1 or 1:2 ratio of Λ:Δ), point group *C*<sub>2</sub>
 - Landscape-oriented quadrilateral ligands: (15.92 ± 0.10) × (9.53 ± 0.13) Å
 - Portrait-oriented quadrilateral ligands: (14.56 ± 0.22) × (12.12 ± 0.11, 10.43 ± 0.18) Å
 - Most distorted prismatic geometry
@@ -113,9 +114,12 @@ Analysis of tetramine **A** geometries observed in crystal structures of cages *
 - All three tetramine units in landscape orientation
 - Mean geometry: (15.92 ± 0.22) × (9.70 ± 0.50) Å
 - Close to default conformation
+- Homochiral metal vertices (all Δ or all Λ), point group *D*<sub>3</sub> for each of the three independent cages
+
+The point groups were determined from the crystal structures (counterions and solvent removed) with PRISMol (outcome 2, realized topology). Cage **2** needs `--bond-scale 1.25`, as one of its Zn–N bonds is 2.32 Å. The optimised structures (folders 4 and 5) have the same point groups.
 
 ## Diastereomers of Cage 2
-To understand why cage **2** crystallises as the observed diastereomer (one portrait and two landscape tetramines, heterochiral metal vertices), its energy was compared with two predicted homochiral diastereomers built from *C*<sub>2</sub>-symmetric tetramines (all-landscape and all-portrait). The structures were optimised with GFN2-xTB with ALPB(MeCN) and then with r<sup>2</sup>SCAN-3c in the gas phase (ORCA 6.1.0). Relative energies in kJ mol<sup>−1</sup>:
+To understand why cage **2** crystallises as the observed diastereomer (two portrait and one landscape tetramines, heterochiral metal vertices), its energy was compared with two predicted homochiral diastereomers built from *C*<sub>2</sub>-symmetric tetramines (all-landscape and all-portrait). The structures were optimised with GFN2-xTB with ALPB(MeCN) and then with r<sup>2</sup>SCAN-3c in the gas phase (ORCA 6.1.0). Relative energies in kJ mol<sup>−1</sup>:
 
 | Diastereomer | GFN2-xTB (MeCN) | r<sup>2</sup>SCAN-3c (gas) |
 |---|---|---|
