@@ -33,7 +33,7 @@ No standard-state correction is needed, as two molecules give two.
 
 Every optimised structure keeps the connectivity, the six-coordinate Zn and the Δ/Λ handedness of all Zn centres of its start structure. Tet1–3, TP1 and TP3 are homochiral. The Cube (6 Δ + 2 Λ) and TP2 (4 Δ + 2 Λ) have mixed handedness, as in their crystal structures.
 
-Point groups from PRISMol v1.0.0 (P. C. P. Teeuwen, Zenodo, 2026, DOI: [10.5281/zenodo.23516276](https://doi.org/10.5281/zenodo.23516276)), for the structures in `structures/GFN2_ALPB_MeCN/`: outcome 2 (realized topology) and outcome 4 (pure geometry):
+Point groups from PRISMol v1.0 (P. C. P. Teeuwen, Zenodo, 2026, DOI: [10.5281/zenodo.23516276](https://doi.org/10.5281/zenodo.23516276)), for the structures in `structures/GFN2_ALPB_MeCN/`: outcome 2 (realized topology) and outcome 4 (pure geometry):
 
 | Species | Zn configuration | Outcome 2 | Outcome 4 |
 |---|---|---|---|
